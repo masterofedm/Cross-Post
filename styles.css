@@ -1,0 +1,87 @@
+@charset "utf-8";
+
+/* Body Styles */
+body {
+    box-shadow: 10px 0 50px #333333, -10px 0 50px #333333;
+    background: linear-gradient(to bottom, #eeeeee 50%, #aaaaaa 100%);
+}
+
+/* Tab Navigation Styles */
+body header nav.tabs {
+    background: url('nav_bg.jpg') no-repeat center center / cover;
+}
+
+body header nav.tabs li {
+    border: 1px solid white;
+    border-bottom: none;
+    border-top-left-radius: 1em;
+    border-top-right-radius: 1em;
+    overflow: hidden;
+}
+
+body header nav.tabs li:hover,
+body header nav.tabs li.active {
+    box-shadow: 0 -3px 3px -3px black, 3px 0 3px -3px black, -3px 0 3px -3px black;
+}
+
+/* Left Section Styles */
+#left nav.vertical {
+    border: 1px solid #8c1d40;
+    border-radius: 0.75em;
+    overflow: hidden;
+}
+
+#hours {
+    border: 1px solid #ffc627;
+    border-radius: 0.75em;
+    overflow: hidden;
+}
+
+#hours h2 {
+    border-bottom: 1px solid #333333;
+}
+
+/* Center Section Styles */
+#nutrition {
+    border: 1px solid #333333;
+}
+
+#nutrition p {
+    border-top: 1px solid #333333;
+}
+
+#nutrition p:first-of-type {
+    border-top: none;
+}
+
+#nutrition p:nth-of-type(2) {
+    border-top: none;
+}
+
+#nutrition p.subcategory {
+    border-top: none;
+}
+
+/* Right Section Styles */
+#right blockquote {
+    background-color: white;
+    border: 1px solid #8c1d40;
+    border-radius: 25px;
+    filter: drop-shadow(5px 5px 10px #333333);
+}
+
+#right blockquote::before {
+    border: 26px solid transparent;
+    border-left-color: #8c1d40;
+    transform: rotate(-45deg);
+}
+
+#right blockquote::after {
+    border: 25px solid transparent;
+    border-left-color: white;
+    transform: rotate(-45deg);
+}
+
+#right cite img {
+    border-radius: 50%;
+}
